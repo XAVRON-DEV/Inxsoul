@@ -934,7 +934,7 @@
 
       if (hasError) return;
 
-      const endpoint = cfg.contact?.formspreeEndpoint || 'https://formspree.io/f/xvkakkvr';
+      const endpoint = cfg.contact?.formspreeEndpoint || 'https://formspree.io/f/mbgobewl';
 
       if (submitBtn) {
         submitBtn.disabled = true;

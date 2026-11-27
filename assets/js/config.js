@@ -27,7 +27,7 @@ window.PORTFOLIO_CONFIG = {
   // --------------------------------------------------------------------------
   contact: {
     email: "Contact.Advertise@proton.me",
-    formspreeEndpoint: "https://formspree.io/f/xvkakkvr",
+    formspreeEndpoint: "https://formspree.io/f/mbgobewl",
     telegram: "https://t.me/InxSoul",
     telegramHandle: "@InxSoul",
     instagram: "https://www.instagram.com/inxsoul1",
