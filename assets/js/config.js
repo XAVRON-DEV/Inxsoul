@@ -9,7 +9,7 @@ window.PORTFOLIO_CONFIG = {
   // 1. OWNER & BRAND IDENTITY
   // --------------------------------------------------------------------------
   brand: "InxSoul",
-  ownerName: "InxSoul",
+  ownerName: "Maikash",
   location: "Kolkata, India",
   locationShort: "Kolkata, IN",
   timezone: "Asia/Kolkata",
@@ -55,7 +55,7 @@ window.PORTFOLIO_CONFIG = {
   // 4. HOME HERO & REAL STATS
   // --------------------------------------------------------------------------
   hero: {
-    greeting: "Hi, I'm InxSoul",
+    greeting: "Hi, I'm Maikash",
     tagline: "Full-stack developer & Meta Ads strategist.",
     supportingLine:
       "I build fast, mobile-first web products and run structured Facebook & Instagram ad campaigns—combining clean code, pixel tracking, and high-converting landing pages.",
@@ -390,9 +390,9 @@ window.PORTFOLIO_CONFIG = {
   // --------------------------------------------------------------------------
   about: {
     teaser:
-      "I'm InxSoul—a full-stack developer and Meta Ads practitioner based in Kolkata, India. By combining clean web engineering with Facebook & Instagram ad management, I help products both get built properly and reach the right audience.",
+      "I'm Maikash, a full-stack developer and Meta Ads practitioner based in Kolkata, India, building under the name InxSoul. By combining clean web engineering with Facebook & Instagram ad management, I help products both get built properly and reach the right audience.",
     intro:
-      "I'm InxSoul, a full-stack web developer and Meta Ads specialist based in Kolkata, India. I enjoy building practical products from scratch and helping businesses turn traffic into real leads.",
+      "I'm Maikash—a full-stack web developer and Meta Ads specialist based in Kolkata, India, working under the alias InxSoul. I enjoy building practical products from scratch and helping businesses turn traffic into real leads.",
     whatIBuild:
       "On the engineering side (visible across github.com/stackotools and github.com/XAVRON-DEV), I've shipped MERN applications like QueryHub and AI Finance Manager alongside zero-signup client-side utilities in Web Tools. On the growth side, I manage Meta Ads (Facebook & Instagram)—setting up campaigns, testing creatives and audiences, configuring Meta Pixel events, and pairing ads with fast mobile landing pages.",
     // TODO: Replace with what you are actively learning right now
