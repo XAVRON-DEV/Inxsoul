@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# TODO: Replace https://inxsoul.dev with your final deployed domain
+Sitemap: https://inxsoul.dev/sitemap.xml
