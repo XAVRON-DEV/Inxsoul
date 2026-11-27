@@ -228,6 +228,9 @@
     if (contact.instagram && !isTodoValue(contact.instagram)) {
       socialLinks.push({ label: 'Instagram', href: contact.instagram });
     }
+    if (contact.facebook && !isTodoValue(contact.facebook)) {
+      socialLinks.push({ label: 'Facebook', href: contact.facebook });
+    }
     if (contact.email && !isTodoValue(contact.email)) {
       socialLinks.push({ label: 'Email', href: `mailto:${contact.email}` });
     }
@@ -785,10 +788,13 @@
       const c = cfg.contact;
       const emailDisplay = c.email || 'TODO-your-email@example.com';
 
+      const emailHasValue = !isTodoValue(emailDisplay);
+
       const rows = [
         {
           label: 'Email',
           value: emailDisplay,
+          valueHref: emailHasValue ? `mailto:${emailDisplay}` : null,
           actionHtml: `<button type="button" class="btn btn--secondary btn--sm" id="copy-email-btn">Copy</button>`
         },
         {
@@ -798,8 +804,13 @@
         },
         {
           label: 'Instagram',
-          value: c.instagramHandle || '@web.devlop.4u',
+          value: c.instagramHandle || '@inxsoul1',
           href: c.instagram
+        },
+        {
+          label: 'Facebook',
+          value: c.facebookHandle || 'facebook.com/RealTalks0',
+          href: c.facebook
         },
         {
           label: 'GitHub (Personal)',
@@ -819,11 +830,15 @@
             ? row.actionHtml
             : `<a href="${escapeHtml(row.href)}" class="btn btn--secondary btn--sm" target="_blank" rel="noopener noreferrer">Open ↗</a>`;
 
+          const valHtml = row.valueHref
+            ? `<a href="${escapeHtml(row.valueHref)}" class="reach-item-val" style="color: var(--accent); text-decoration: underline; text-underline-offset: 3px;">${escapeHtml(row.value)}</a>`
+            : `<span class="reach-item-val">${escapeHtml(row.value)}</span>`;
+
           return `
             <div class="reach-item">
               <div class="reach-item-text">
                 <span class="mono-label">${escapeHtml(row.label)}</span>
-                <span class="reach-item-val">${escapeHtml(row.value)}</span>
+                ${valHtml}
               </div>
               ${rightSide}
             </div>

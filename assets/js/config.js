@@ -26,13 +26,14 @@ window.PORTFOLIO_CONFIG = {
   // 2. CONTACT & SOCIAL LINKS
   // --------------------------------------------------------------------------
   contact: {
-    // TODO: Replace with your real business/freelance email
-    email: "TODO-your-email@example.com",
+    email: "Contact.Advertise@proton.me",
     formspreeEndpoint: "https://formspree.io/f/xvkakkvr",
     telegram: "https://t.me/InxSoul",
     telegramHandle: "@InxSoul",
-    instagram: "https://www.instagram.com/web.devlop.4u?fqnt=MXJmN2g5NjJsemdtMQ==",
-    instagramHandle: "@web.devlop.4u",
+    instagram: "https://www.instagram.com/inxsoul1",
+    instagramHandle: "@inxsoul1",
+    facebook: "https://www.facebook.com/RealTalks0",
+    facebookHandle: "facebook.com/RealTalks0",
     githubPersonal: "https://github.com/XAVRON-DEV",
     githubOrg: "https://github.com/stackotools",
     // TODO: Replace with a hosted PDF link (e.g. /assets/InxSoul-Resume.pdf or Google Drive link)
